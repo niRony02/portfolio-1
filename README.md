@@ -9,7 +9,7 @@ Personal developer portfolio for **Nahidul Islam Rony**, BSc in Computer Science
 - **Hero & Overview** — Introduction, academic status, and technical snapshot
 - **About Me** — Background, CS foundation, and web development journey
 - **Technical Skills** — Frontend, Backend, Database, Languages, Tools, and CSE Fundamentals
-- **Selected Projects** — Verified projects from GitHub including MetroSync, Cat Programming Language (`catc`), Mini-Compiler & TAC Optimizer, and DevConf 2026 (`B14-A01`)
+- **Selected Projects** — Verified projects from GitHub including MetroSync, Cat Programming Language (`catc`), and Mini-Compiler & TAC Optimizer
 - **Education** — BSc in Computer Science and Engineering at Metropolitan University
 - **Contact** — Email (`nirony2002@gmail.com`), GitHub, LinkedIn, and accessible inquiry composer
 
