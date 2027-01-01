@@ -33,3 +33,9 @@
   .hero-panel, .card { background: var(--bg-surface); }
   .reveal { opacity: 1 !important; filter: none !important; animation: none !important; }
 }
+/* PC screens only: start both columns at the top */
+@media (min-width: 900px) {
+  .hero { padding-top: 1.5rem; }
+  .hero-grid { align-items: start; }
+  .hero-copy { margin-top: 3.5rem; }
+}
