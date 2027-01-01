@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#0c171c">
+  <meta name="theme-color" content="#22252e">
   <meta
     name="description"
     content="Portfolio of Nahidul Islam Rony — CSE student at Metropolitan University, Bangladesh and aspiring software developer focused on web development."
@@ -500,6 +500,20 @@
               </a>
             </div>
           </article>
+          <article class="card project-card reveal" data-category="web">
+            <div class="project-top"><span class="project-type">Web Development</span><span class="project-role">Personal Project</span></div>
+            <h3 class="project-title">Developer Portfolio</h3>
+            <p class="project-desc">Responsive portfolio built with semantic HTML5, modular CSS and vanilla JavaScript ES modules.</p>
+            <ul class="project-tech" aria-label="Technologies used"><li class="tag">HTML5</li><li class="tag">CSS3</li><li class="tag">JavaScript</li></ul>
+            <div class="project-links"><a href="https://github.com/niRony02/portfolio-1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" aria-label="Developer Portfolio repository (opens in new tab)">GitHub Repo</a> <a href="https://nirony02.github.io/portfolio-1/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm" aria-label="Developer Portfolio live site (opens in new tab)">Live Site</a></div>
+          </article>
+          <article class="card project-card reveal" data-category="systems">
+            <div class="project-top"><span class="project-type">Language Design</span><span class="project-role">Academic Project</span></div>
+            <h3 class="project-title">CAT Core Interpreter</h3>
+            <p class="project-desc">The core Flex, Bison and C version of my Cat language, with an AST, a symbol table, if/else, while loops and console input.</p>
+            <ul class="project-tech" aria-label="Technologies used"><li class="tag">C</li><li class="tag">Flex</li><li class="tag">Bison</li></ul>
+            <div class="project-links"><a href="https://github.com/niRony02/CAT-the-programming-language" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" aria-label="CAT Core Interpreter repository (opens in new tab)">GitHub Repo</a></div>
+          </article>
         </div>
 
         <div class="projects-footer reveal">
@@ -575,32 +589,11 @@
           <div class="card contact-card reveal">
             <div>
               <h3>Direct Channels</h3>
-              <p>Reach out directly by email or connect on GitHub and LinkedIn.</p>
+              <p>Connect with me on LinkedIn or GitHub.</p>
             </div>
 
             <ul class="contact-list">
-              <li class="contact-item">
-                <div class="contact-item-main">
-                  <span class="contact-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <rect x="2" y="4" width="20" height="16" rx="2" />
-                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-                    </svg>
-                  </span>
-                  <div>
-                    <span class="contact-label">Email</span>
-                    <a href="mailto:nirony2002@gmail.com" class="contact-link">nirony2002@gmail.com</a>
-                  </div>
-                </div>
-                <button
-                  type="button"
-                  class="btn btn-ghost btn-sm"
-                  id="copy-email-btn"
-                  data-email="nirony2002@gmail.com"
-                >
-                  Copy
-                </button>
-              </li>
+              
 
               <li class="contact-item">
                 <div class="contact-item-main">
@@ -648,82 +641,7 @@
             <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
           </div>
 
-          <form
-            class="card contact-form reveal"
-            id="contact-form"
-            action="mailto:nirony2002@gmail.com"
-            method="GET"
-            novalidate
-          >
-            <h3>Send a Message</h3>
-
-            <div class="field">
-              <label for="contact-name">Full Name <span aria-hidden="true">*</span></label>
-              <input
-                type="text"
-                id="contact-name"
-                name="name"
-                autocomplete="name"
-                enterkeyhint="next"
-                required
-                minlength="2"
-                placeholder="Your name"
-                aria-invalid="false"
-                data-error="contact-name-error"
-              >
-              <span id="contact-name-error" class="error-msg">
-                <span aria-hidden="true">!</span> Please enter your name (at least 2 characters).
-              </span>
-            </div>
-
-            <div class="field">
-              <label for="contact-email">Email Address <span aria-hidden="true">*</span></label>
-              <span id="contact-email-hint" class="field-hint">Format: name@example.com</span>
-              <input
-                type="email"
-                id="contact-email"
-                name="email"
-                inputmode="email"
-                autocomplete="email"
-                autocorrect="off"
-                autocapitalize="none"
-                spellcheck="false"
-                enterkeyhint="next"
-                required
-                pattern="^[^\s@]+@[^\s@]+\.[^\s@]{2,}$"
-                placeholder="you@example.com"
-                aria-describedby="contact-email-hint"
-                aria-invalid="false"
-                data-error="contact-email-error"
-              >
-              <span id="contact-email-error" class="error-msg">
-                <span aria-hidden="true">!</span> Enter a valid email address in the format name@example.com.
-              </span>
-            </div>
-
-            <div class="field">
-              <label for="contact-message">Message <span aria-hidden="true">*</span></label>
-              <span id="contact-message-hint" class="field-hint">Include internship details, project context, or a brief greeting.</span>
-              <textarea
-                id="contact-message"
-                name="message"
-                required
-                minlength="10"
-                placeholder="Hello Nahidul, I'd like to connect regarding..."
-                aria-describedby="contact-message-hint"
-                aria-invalid="false"
-                data-error="contact-message-error"
-              ></textarea>
-              <span id="contact-message-error" class="error-msg">
-                <span aria-hidden="true">!</span> Please write a short message (at least 10 characters).
-              </span>
-            </div>
-
-            <div class="form-footer">
-              <button type="submit" class="btn btn-primary">Compose Email</button>
-              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-            </div>
-          </form>
+          
         </div>
       </div>
     </section>
