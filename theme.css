@@ -26,3 +26,9 @@
   @keyframes swish { 50% { transform: rotate(-14deg); } }
 }
 .contact-grid { grid-template-columns: minmax(0, 40rem); justify-content: center; }
+/* PC screens only: start both columns at the top */
+@media (min-width: 900px) {
+  .hero { padding-top: 1.5rem; }
+  .hero-grid { align-items: start; }
+  .hero-copy { margin-top: 3.5rem; }
+}
