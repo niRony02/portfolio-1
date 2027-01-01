@@ -1,28 +1,35 @@
-/* Matches the GitHub banner: soft slate, sage, sand cat */
+/* Matches the GitHub banner: solid black, sky blue, apricot cat */
 @media (forced-colors: none) {
   :root {
-    --bg-canvas: #22252e; --bg-elevated: #272b35; --bg-surface: #2d313c; --bg-surface-hover: #353a47;
-    --bg-glass: rgba(34, 37, 46, .88);
-    --text-primary: #e8e4de; --text-secondary: #bcbac0; --text-muted: #9b9aa5;
-    --accent: #b3cdb9; --accent-strong: #9dbba5; --accent-ink: #1f2b24;
-    --accent-soft: rgba(179, 205, 185, .1); --accent-border: rgba(179, 205, 185, .28);
-    --success: #b3cdb9; --border-subtle: #363a47; --border-strong: #444957;
-    --scrollbar-track: #22252e; --scrollbar-thumb: #444957;
+    --bg-canvas: #0a0a0a; --bg-elevated: #111111; --bg-surface: #161616; --bg-surface-hover: #1f1f1f;
+    --bg-glass: #0a0a0a;
+    --text-primary: #ffffff; --text-secondary: #d4d4d4; --text-muted: #a3a3a3;
+    --accent: #7dd3fc; --accent-strong: #38bdf8; --accent-ink: #082f49;
+    --accent-soft: rgba(125, 211, 252, .12); --accent-border: rgba(125, 211, 252, .4);
+    --success: #86efac; --border-subtle: #262626; --border-strong: #333333;
+    --scrollbar-track: #0a0a0a; --scrollbar-thumb: #404040;
   }
   body, body::before, .hero, .hero::before { background-image: none; }
   .hero-panel { box-shadow: 0 16px 40px rgba(0, 0, 0, .2); }
 }
 .hero-panel { position: relative; overflow: visible; margin-top: 3.5rem; }
-.cat { position: absolute; right: 1.5rem; bottom: 100%; width: 80px; height: 72px; overflow: visible; fill: #d9ae85; }
-.cat .tail { fill: none; stroke: #d9ae85; stroke-width: 5; stroke-linecap: round; transform-origin: 54px 68px; }
-.cat .eye { fill: #22252e; }
+.cat { position: absolute; right: 1.5rem; bottom: 100%; width: 80px; height: 72px; overflow: visible; fill: #fbbf77; }
+.cat .tail { fill: none; stroke: #fbbf77; stroke-width: 5; stroke-linecap: round; transform-origin: 54px 68px; }
+.cat .eye { fill: #0a0a0a; }
 .run { border-top: 1px solid var(--border-strong); padding: 1rem 1.15rem; font: .8rem/1.8 var(--font-mono); overflow-x: auto; }
 .run pre { margin: 0; font: inherit; }
 .run span { display: block; padding: 0 .4rem; border-radius: 4px; }
-.run span.on { background: rgba(179, 205, 185, .14); }
-.run output { color: #e3c58f; }
+.run span.on { background: rgba(125, 211, 252, .16); }
+.run output { color: #fcd34d; }
 @media (prefers-reduced-motion: no-preference) {
   .cat .tail { animation: swish 3s ease-in-out infinite; }
   @keyframes swish { 50% { transform: rotate(-14deg); } }
 }
 .contact-grid { grid-template-columns: minmax(0, 40rem); justify-content: center; }
+/* Solid surfaces: no gradients, blur or fading */
+@media (forced-colors: none) {
+  body, body::before, .hero, .hero::before { background-image: none; }
+  .site-header, .site-header * { backdrop-filter: none; }
+  .hero-panel, .card { background: var(--bg-surface); }
+  .reveal { opacity: 1 !important; filter: none !important; animation: none !important; }
+}
