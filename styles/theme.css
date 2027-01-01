@@ -1,0 +1,23 @@
+/* Matches the GitHub banner: deep teal ink, tea green, ginger cat */
+@media (forced-colors: none) {
+  :root {
+    --bg-canvas: #0c171c; --bg-elevated: #0f1e24; --bg-surface: #12232a; --bg-surface-hover: #193038;
+    --bg-glass: rgba(12, 23, 28, .85);
+    --text-primary: #f2f6f4; --text-secondary: #a9c2bd; --text-muted: #7c9e99;
+    --accent: #5eead4; --accent-strong: #10b981; --border-subtle: #1f383e; --border-strong: #27454a;
+    --scrollbar-track: #0c171c; --scrollbar-thumb: #27454a;
+  }
+}
+.hero-panel { position: relative; overflow: visible; margin-top: 3.5rem; }
+.cat { position: absolute; right: 1.5rem; bottom: 100%; width: 80px; height: 72px; overflow: visible; fill: #e8a65b; }
+.cat .tail { fill: none; stroke: #e8a65b; stroke-width: 5; stroke-linecap: round; transform-origin: 54px 68px; }
+.cat .eye { fill: #0c171c; }
+.run { border-top: 1px solid var(--border-strong); padding: 1rem 1.15rem; font: .8rem/1.8 var(--font-mono); overflow-x: auto; }
+.run pre { margin: 0; font: inherit; }
+.run span { display: block; padding: 0 .4rem; border-radius: 4px; }
+.run span.on { background: rgba(16, 185, 129, .18); }
+.run output { color: #f2c14e; }
+@media (prefers-reduced-motion: no-preference) {
+  .cat .tail { animation: swish 3s ease-in-out infinite; }
+  @keyframes swish { 50% { transform: rotate(-14deg); } }
+}
