@@ -1,23 +1,28 @@
-/* Matches the GitHub banner: deep teal ink, tea green, ginger cat */
+/* Matches the GitHub banner: soft slate, sage, sand cat */
 @media (forced-colors: none) {
   :root {
-    --bg-canvas: #0c171c; --bg-elevated: #0f1e24; --bg-surface: #12232a; --bg-surface-hover: #193038;
-    --bg-glass: rgba(12, 23, 28, .85);
-    --text-primary: #f2f6f4; --text-secondary: #a9c2bd; --text-muted: #7c9e99;
-    --accent: #5eead4; --accent-strong: #10b981; --border-subtle: #1f383e; --border-strong: #27454a;
-    --scrollbar-track: #0c171c; --scrollbar-thumb: #27454a;
+    --bg-canvas: #22252e; --bg-elevated: #272b35; --bg-surface: #2d313c; --bg-surface-hover: #353a47;
+    --bg-glass: rgba(34, 37, 46, .88);
+    --text-primary: #e8e4de; --text-secondary: #bcbac0; --text-muted: #9b9aa5;
+    --accent: #b3cdb9; --accent-strong: #9dbba5; --accent-ink: #1f2b24;
+    --accent-soft: rgba(179, 205, 185, .1); --accent-border: rgba(179, 205, 185, .28);
+    --success: #b3cdb9; --border-subtle: #363a47; --border-strong: #444957;
+    --scrollbar-track: #22252e; --scrollbar-thumb: #444957;
   }
+  body, body::before, .hero, .hero::before { background-image: none; }
+  .hero-panel { box-shadow: 0 16px 40px rgba(0, 0, 0, .2); }
 }
 .hero-panel { position: relative; overflow: visible; margin-top: 3.5rem; }
-.cat { position: absolute; right: 1.5rem; bottom: 100%; width: 80px; height: 72px; overflow: visible; fill: #e8a65b; }
-.cat .tail { fill: none; stroke: #e8a65b; stroke-width: 5; stroke-linecap: round; transform-origin: 54px 68px; }
-.cat .eye { fill: #0c171c; }
+.cat { position: absolute; right: 1.5rem; bottom: 100%; width: 80px; height: 72px; overflow: visible; fill: #d9ae85; }
+.cat .tail { fill: none; stroke: #d9ae85; stroke-width: 5; stroke-linecap: round; transform-origin: 54px 68px; }
+.cat .eye { fill: #22252e; }
 .run { border-top: 1px solid var(--border-strong); padding: 1rem 1.15rem; font: .8rem/1.8 var(--font-mono); overflow-x: auto; }
 .run pre { margin: 0; font: inherit; }
 .run span { display: block; padding: 0 .4rem; border-radius: 4px; }
-.run span.on { background: rgba(16, 185, 129, .18); }
-.run output { color: #f2c14e; }
+.run span.on { background: rgba(179, 205, 185, .14); }
+.run output { color: #e3c58f; }
 @media (prefers-reduced-motion: no-preference) {
   .cat .tail { animation: swish 3s ease-in-out infinite; }
   @keyframes swish { 50% { transform: rotate(-14deg); } }
 }
+.contact-grid { grid-template-columns: minmax(0, 40rem); justify-content: center; }
